@@ -11,6 +11,7 @@ import dto.Pages;
 import pl.EditorPO;
 
 public class SearchWord {
+	
 	public static List<String> searchKeyword(String keyword, List<Documents> docs) {
 		final Logger LOGGER = LogManager.getLogger(EditorPO.class);
 		// TODO Auto-generated method stub
